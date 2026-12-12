@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Portfolioo/',
+    base: process.env.NETLIFY ? '/' : '/Portfolioo/',
     plugins: [
       react(),
       tailwindcss(),
